@@ -1,4 +1,4 @@
-v_k: vectors
+v_k (k = 1, 2, ..., n): vectors
 
 #### Average (vector)
 
@@ -10,4 +10,16 @@ v_k: vectors
 
 ```
 δ_k = || v_k - μ ||
+```
+
+#### Variance (real)
+
+```
+V = (1 / n) Σ δ_k^2
+```
+
+#### Standard Derivation (real)
+
+```
+σ = √ V
 ```

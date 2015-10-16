@@ -6,7 +6,7 @@ v_k (k = 1, 2, ..., n): vectors
 μ = (1 / n) Σ v_k
 ```
 
-#### Derivation (real)
+#### Deviation (real)
 
 ```
 δ_k = || v_k - μ ||
@@ -18,7 +18,7 @@ v_k (k = 1, 2, ..., n): vectors
 V = (1 / n) Σ δ_k^2
 ```
 
-#### Standard Derivation (real)
+#### Standard Deviation (real)
 
 ```
 σ = √ V

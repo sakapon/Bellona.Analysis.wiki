@@ -1,6 +1,6 @@
 v_k (k = 1, 2, ..., n): vectors
 
-#### Average (vector)
+#### Mean (vector)
 
 ```
 μ = (1 / n) Σ v_k

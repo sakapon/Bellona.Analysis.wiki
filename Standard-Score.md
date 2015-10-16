@@ -1,5 +1,5 @@
 Average (vector)
 
-```latex
+```tex
 \mu = \frac{1}{n}
 ```

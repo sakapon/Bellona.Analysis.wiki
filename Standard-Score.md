@@ -1,5 +1,13 @@
-Average (vector)
+v_k: vectors
 
-```tex
-\mu = \frac{1}{n}
+#### Average (vector)
+
+```
+μ = (1 / n) Σ v_k
+```
+
+#### Derivation (real)
+
+```
+δ_k = || v_k - μ ||
 ```

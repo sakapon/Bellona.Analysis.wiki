@@ -30,6 +30,18 @@ foreach (var record in cluster0.Records)
     Console.WriteLine(record.Element.Name);
 ```
 
+#### Specify Parameters
+
+```c#
+// 
+var model = ClusteringModel.CreateAuto<Color>(c => new double[] { c.R, c.G, c.B })
+    .Train(colors, 20, 1.5);
+
+// 
+var model = ClusteringModel.CreateFromNumber<Color>(c => new double[] { c.R, c.G, c.B }, 10)
+    .Train(colors, 30);
+```
+
 #### More Actions
 
 ```c#

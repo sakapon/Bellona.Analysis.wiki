@@ -1,0 +1,41 @@
+#### Simplest Way
+The following code creates a trained clustering model with colors data.
+
+```c#
+// Colors data.
+var colors = new[] { Color.Red, Color.Orange, Color.Yellow, Color.Green, Color.Blue, Color.Indigo, Color.Violet };
+
+// Initializes and trains a clustering model.
+// The lambda expression is to specify features of each color by an array of System.Double.
+var model = ClusteringModel.CreateAuto<Color>(c => new double[] { c.R, c.G, c.B })
+    .Train(colors);
+```
+
+The number of clusters doesn't need to be specified for `CreateAuto` method.
+
+Remark that `ClusteringModel<T>` objects are immutable.
+`CreateAuto` method returns an empty model, and `Train` method returns a trained model.
+So use method chaining.
+
+#### Use Result
+You can access the trained result via `Clusters` property.
+
+```c#
+// Gets a cluster in the trained model.
+var cluster0 = model.Clusters[0];
+Console.WriteLine(cluster0.Id);
+
+// Enumerates colors in cluster0.
+foreach (var record in cluster0.Records)
+    Console.WriteLine(record.Element.Name);
+```
+
+#### More Actions
+
+```c#
+// Assigns the gold to the suitable cluster.
+var cluster = model.Assign(Color.Gold);
+
+// Adds more data to an existing model.
+var model2 = model.Train(colors2);
+```

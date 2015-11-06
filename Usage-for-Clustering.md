@@ -33,11 +33,15 @@ foreach (var record in cluster0.Records)
 #### Specify Parameters
 
 ```c#
-// 
+// Specifies the maximum number of clusters and the maximum standard score in σ.
 var model = ClusteringModel.CreateAuto<Color>(c => new double[] { c.R, c.G, c.B })
     .Train(colors, 20, 1.5);
+```
 
-// 
+Use `CreateFromNumber` method to fix the number of clusters.
+
+```c#
+// Specifies the number of clusters and the maximum number of iterations.
 var model = ClusteringModel.CreateFromNumber<Color>(c => new double[] { c.R, c.G, c.B }, 10)
     .Train(colors, 30);
 ```
@@ -51,3 +55,5 @@ var cluster = model.Assign(Color.Gold);
 // Adds more data to an existing model.
 var model2 = model.Train(colors2);
 ```
+
+Remark that `Assign` method doesn't train the model with the new data.

@@ -71,6 +71,6 @@ var fixedModel = ClusteringModel.CreateFromNumber<Color>(c => new double[] { c.R
     .Train(colors);
 
 // Converts ClusteringModel to AutoClusteringModel.
-var autoModel = fixedModel.ToFixedModel()
+var autoModel = fixedModel.ToAutoModel()
     .Train(colors2);
 ```
